@@ -1,0 +1,18 @@
+{
+  "item.sandevistan.sandevistan_implant": "Имплант «Сандевистан»",
+  "key.categories.sandevistan": "Сандевистан",
+  "key.sandevistan.ability1": "1: Замедление времени",
+  "key.sandevistan.ability2": "2: Остаточный образ (рывок)",
+  "key.sandevistan.ability3": "3: Призрачный удар",
+  "key.sandevistan.ability4": "4: Кинетический барьер",
+  "key.sandevistan.ability5": "5: УЛЬТИМЕЙТ — Лунный предел",
+  "msg.sandevistan.not_installed": "Сначала установи имплант «Сандевистан» (ПКМ)!",
+  "msg.sandevistan.installed": "Сандевистан установлен. Добро пожаловать в Найт-Сити, эджраннер.",
+  "msg.sandevistan.already": "Сандевистан уже установлен.",
+  "msg.sandevistan.cooldown": "Перезарядка: %s с",
+  "msg.sandevistan.no_target": "Нет цели рядом!",
+  "msg.sandevistan.ult_locked": "Ультимейт заблокирован — нужно 5 убийств!",
+  "msg.sandevistan.ult_ready": "⚡ УЛЬТИМЕЙТ ГОТОВ ⚡",
+  "hud.sandevistan.kills": "СЕРИЯ УБИЙСТВ",
+  "hud.sandevistan.ready": "ГОТОВ"
+}

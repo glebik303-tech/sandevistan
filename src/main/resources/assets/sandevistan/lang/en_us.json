@@ -1,0 +1,18 @@
+{
+  "item.sandevistan.sandevistan_implant": "Sandevistan Implant",
+  "key.categories.sandevistan": "Sandevistan",
+  "key.sandevistan.ability1": "1: Time Dilation",
+  "key.sandevistan.ability2": "2: Afterimage Dash",
+  "key.sandevistan.ability3": "3: Phantom Strike",
+  "key.sandevistan.ability4": "4: Kinetic Barrier",
+  "key.sandevistan.ability5": "5: ULTIMATE - Moon Limit",
+  "msg.sandevistan.not_installed": "Install the Sandevistan implant first (right click)!",
+  "msg.sandevistan.installed": "Sandevistan installed. Welcome to Night City, edgerunner.",
+  "msg.sandevistan.already": "Sandevistan is already installed.",
+  "msg.sandevistan.cooldown": "Cooldown: %s s",
+  "msg.sandevistan.no_target": "No target nearby!",
+  "msg.sandevistan.ult_locked": "Ultimate is locked - get 5 kills!",
+  "msg.sandevistan.ult_ready": "⚡ ULTIMATE READY ⚡",
+  "hud.sandevistan.kills": "KILL STREAK",
+  "hud.sandevistan.ready": "READY"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["RDR", "CNC", "RDR"],
+  "key": {
+    "R": { "item": "minecraft:redstone_block" },
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "minecraft:clock" },
+    "N": { "item": "minecraft:netherite_ingot" }
+  },
+  "result": { "item": "sandevistan:sandevistan_implant", "count": 1 }
+}

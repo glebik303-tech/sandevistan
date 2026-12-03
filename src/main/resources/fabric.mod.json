@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "sandevistan",
+  "version": "${version}",
+  "name": "Sandevistan",
+  "description": "Сандевистан из Cyberpunk: Edgerunners — 4 способности, ультимейт и шкала убийств.",
+  "authors": ["YOUR_GITHUB_USERNAME"],
+  "contact": {
+    "homepage": "https://github.com/YOUR_GITHUB_USERNAME/sandevistan-mod",
+    "sources": "https://github.com/YOUR_GITHUB_USERNAME/sandevistan-mod",
+    "issues": "https://github.com/YOUR_GITHUB_USERNAME/sandevistan-mod/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/sandevistan/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.sandevistan.SandevistanMod"],
+    "client": ["com.sandevistan.client.SandevistanClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
